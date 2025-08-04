@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #002b5c;
+  --background: #e6f2f9;
+  --card-background: #ffffff;
+  --text: #333333;
+}
+
+body {
+  color: var(--text);
+  background-color: var(--background);
+}
+
+@layer components {
+  .auth-card {
+    @apply bg-white rounded-2xl shadow-md p-8 w-full max-w-md mx-auto;
+  }
+
+  .auth-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-100 focus:border-blue-300;
+  }
+
+  .primary-button {
+    @apply w-full py-3 rounded-md transition-colors;
+    background-color: #002b5c;
+    color: white;
+  }
+
+  .primary-button:hover {
+    background-color: #003a7a;
+  }
+
+  .secondary-button {
+    @apply px-4 py-2 rounded-md transition-colors border border-gray-300;
+    background-color: white;
+    color: #002b5c;
+  }
+
+  .secondary-button:hover {
+    background-color: #f0f0f0;
+  }
+}
